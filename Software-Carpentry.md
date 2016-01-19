@@ -1,0 +1,86 @@
+# IxD Group Software Carpentry
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [IxD Group Software Carpentry](#ixd-group-software-carpentry)
+	- [Introduction](#introduction)
+	- [Text Editors and IDEs](#text-editors-and-ides)
+		- [Text Editors](#text-editors)
+			- [Atom](#atom)
+			- [Notepad++](#notepad)
+			- [Sublime Text](#sublime-text)
+		- [Integrated Developer Environments](#integrated-developer-environments)
+			- [RStudio - R](#rstudio-r)
+			- [Rodeo - Python](#rodeo-python)
+			- [Arduino](#arduino)
+			- [Processing](#processing)
+	- [Lab wide file storage](#lab-wide-file-storage)
+		- [ClifNAS - Network Attached storage](#clifnas-network-attached-storage)
+		- [Connecting to the NAS](#connecting-to-the-nas)
+	- [Version Control](#version-control)
+		- [Git](#git)
+			- [GitHub](#github)
+			- [Bitbucket](#bitbucket)
+		- [Git GUI’s - Sourcetree, GitHub Desktop](#git-guis-sourcetree-github-desktop)
+	- [Self contained projects in R, NodeJS, Python](#self-contained-projects-in-r-nodejs-python)
+	- [Source code commenting best practices](#source-code-commenting-best-practices)
+	- [Unix shell navigation](#unix-shell-navigation)
+
+<!-- /TOC -->
+## Introduction
+In this guide, we will go over some things to make developing software for research a little easier. This is not a guide about programming, but rather, is a guide about system setup and infrastructure to help make programming and computing within our lab a little easier.
+
+## Text Editors and IDEs
+While it seems a little simple, a good text editor can really help you while you write software. With features such as text highlighting and code completion, a good environment to write software in can make writing code faster and easier. For specific types of programming, IDEs can help by giving you a lot of powerful features that are designed for the type of work you are doing, such a building apps, analyzing data, or developing microcontroller code. In this section, we will go over some great, free options in each category.
+
+### Text Editors
+#### Atom
+The Atom text editor is a very full featured editor with a huge number of add-ons to make it even more powerful. This is Nik's main editor as is free, cross platform, and has very easy ways to enhance the software through packages. Some of the features that are really nice include SFTP access through a free package, lots of themes, a view for projects in the sidebar, and support for almost any language. However, the editor can be a little heavy and sometime slow in some rare instances.
+
+Cross-platform download: https://atom.io
+
+#### Notepad++
+On Windows, Notepad++ is a great text editor. Not as fully featured as Atom, but great syntax highlighting and theme setting. Also fast and stable.
+
+Windows download: https://notepad-plus-plus.org/download/
+
+#### Sublime Text
+Sublime Text is a great editor developed for Mac. Like, Notepad++, it is fast and stable, but like Atom has a lot of packages to help enhance the editor for code development. While great, Sublime is free to try forever. If you don't pay you get a popup every so often asking for support, which can be a little annoying. Also, there are not as many packages as in the Atom editor.
+
+Mac download: http://www.sublimetext.com/2
+
+### Integrated Developer Environments
+#### RStudio - R
+RStudio is the de facto standard IDE for writing R statistics code. Tailor made for R, the IDE has great syntax highlighting, code completion, data viewing, and package management. In addition it has a great feature called R Markdown, which allows you to embed R code into a markdown document that easily export to HTML, PDF, and Word. This lets you write well formatted notes describing the analysis you are doing. A great IDE for R if you like using a development environment like MATLAB.
+
+Cross-platform: https://www.rstudio.com/products/rstudio/download/
+
+#### Rodeo - Python
+For Python data analysis, Rodeo is a nice IDE, similar to RStudio and MATLAB. Great for working with data and plots.
+
+Cross-platform: https://www.yhat.com/products/rodeo/downloads
+
+#### Arduino
+For writing Arduino code, the Arduino IDE is the standard. Lot's of nice mew features in the newest version. One thing to be careful with is that new versions can break old code. Often time, you will need a few versions if you are running old code (1.6.7, 1.0.5, 0.99) but if you are writing new code, start with the newest IDE.
+
+Cross-platform: https://www.arduino.cc/en/Main/Software
+
+#### Processing
+Processing is a great language for interactive screen graphics. The newest Processing IDE has a lot of nice new features. If you haven't upgraded yet, try it out. One thing to note is that there are some compatibility issues between Processing 2 and 3, so you may need both versions to run older and new code.
+
+Cross-platform: https://processing.org/download/
+
+## Lab wide file storage
+### ClifNAS - Network Attached storage
+### Connecting to the NAS
+
+## Version Control
+### Git
+#### GitHub
+#### Bitbucket
+### Git GUI’s - Sourcetree, GitHub Desktop
+
+## Self contained projects in R, NodeJS, Python
+
+## Source code commenting best practices
+
+## Unix shell navigation
