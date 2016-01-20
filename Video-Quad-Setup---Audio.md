@@ -13,22 +13,22 @@ Select "Configure IPv4: Manually"
 
 Use the following settings:
 
-IP Address: 192.168.1.10
+    IP Address: 192.168.1.10
 
-Subnet Mask: 255.255.0.0
+    Subnet Mask: 255.255.0.0
 
 With these settings, you should see that the interface changes to green in the sidebard and and say "Connected"
 
 ## Changing Quad Settings
 With the computer connected to the Quad's server, you can go to the following web address to access the control panel:
 
-http://192.168.1.76
+    http://192.168.1.76
 
 You will need to log in with the following:
 
-Username: admin
+    Username: admin
 
-Password: 000000 
+    Password: 000000 
 
 Once logged in you may need to change the language from Chinese to English in the upper right.
 
