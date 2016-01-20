@@ -21,7 +21,7 @@
     **User ID**: 9863
     **Account ID** 1-0000
 
-[[images/ printerAccounting.png]]
+[[images/printerAccounting.png]]
 
 6. hit apply and then save these as a preset setting so that you don't need to type this each time.
 
