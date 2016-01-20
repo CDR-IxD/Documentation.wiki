@@ -17,7 +17,7 @@ Use the following settings:
 
     Subnet Mask: 255.255.0.0
 
-With these settings, you should see that the interface changes to green in the sidebard and and say "Connected"
+With these settings, you should see that the interface changes to green in the sidebar and and say "Connected"
 
 ## Changing Quad Settings
 With the computer connected to the Quad's server, you can go to the following web address to access the control panel:
@@ -41,4 +41,4 @@ The quad can output on channel of audio through to the single multiview output.
 
 On the right sidebard, there is a selector named drop down for "Audio Output Select"
 
-Select the Audio output you would like to pass through to the multiview output. For example, setting A1 will use the audio from "HDMI IN 1" on the quad inputs.
+Select the Audio output you would like to pass through to the multiview output. For example, setting "A1" will use the audio from "HDMI IN 1" on the quad inputs.
