@@ -3,6 +3,7 @@
 ## Table of Contents
 
 ### General Lab Things
+[Printer Setup](https://github.com/CDR-IxD/Documentation/wiki/Printer-Setup)
 [Software Carpentry](https://github.com/CDR-IxD/Documentation/wiki/Software-Carpentry)
 
 ### AutoIxD
