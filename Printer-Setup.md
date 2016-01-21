@@ -1,6 +1,6 @@
 # How to Setup the CDR Printer for Mac
 
-1. Download XEROX 7335 Driver
+1. Download XEROX 7335 Driver [here](http://www.support.xerox.com/support/workcentre-7328-7335-7345-7346/downloads/enus.html?operatingSystem=macosx1011)
 
 2. Follow installation instructions. At Select Printer, make sure you pick the second icon as shown below.
 
