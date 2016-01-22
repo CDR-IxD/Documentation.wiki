@@ -10,6 +10,8 @@
 ### AutoIxD
 [Video Quad Setup - Audio](https://github.com/CDR-IxD/Documentation/wiki/Video-Quad-Setup---Audio)
 
+[eGolf Video/Audio System](https://github.com/CDR-IxD/Documentation/wiki/eGolf-Video-Audio-Setup)
+
 ### HRI
 
 
