@@ -1,4 +1,4 @@
-Below is a system diagram of the video.audio setup in the eGolf, as well as a link to a parts list.
+Below is a system diagram of the video/audio setup in the eGolf, as well as a link to a parts list.
 
 ## System Diagram
 [[images/eGolfSys.png]]
