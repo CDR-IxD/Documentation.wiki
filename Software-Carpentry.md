@@ -84,3 +84,31 @@ Cross-platform: https://processing.org/download/
 ## Source code commenting best practices
 
 ## Unix shell navigation
+
+## Computer Backup
+
+You need a backup system. No questions. People have lost their entire theses because of spilled coffee on a laptop. Seriously.
+
+A good system includes both local and offsite backup. I recommend both, but offsite does bring up privacy issues.
+
+### Local backup
+Get yourself an external USB 3 hard drive and setup back on your computer. Just use the built in backup feature of your OS (Time Machine on Mac is great, On Windows the hard drive often come with nice software.)
+
+Here are options for a few drives:
+
+1TB: http://amzn.com/B00W8XXRPM
+
+2TB: http://amzn.com/B00DULWSXI
+
+4TB: http://amzn.com/B00E3RH61W
+
+I use Western Digital and prefer them over Seagate usually.
+
+### Cloud Backup
+
+I use Backblaze (https://www.backblaze.com) and it is what we use in the lab. Getting data back can be a pain, but it is cheap ($5/month).
+
+Carbonite: http://www.carbonite.com
+
+### File services
+You should also use Dropbox or Box for your documents or work. Stanford has 50GB box accounts and is behind Stanford firewalls if you care about those things.
