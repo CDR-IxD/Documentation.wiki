@@ -24,6 +24,10 @@
 	- [Self contained projects in R, NodeJS, Python](#self-contained-projects-in-r-nodejs-python)
 	- [Source code commenting best practices](#source-code-commenting-best-practices)
 	- [Unix shell navigation](#unix-shell-navigation)
+	- [Computer Backup](#computer-backup)
+		- [Local backup](#local-backup)
+		- [Cloud Backup](#cloud-backup)
+		- [File services](#file-services)
 
 <!-- /TOC -->
 ## Introduction
