@@ -48,7 +48,7 @@ While it seems a little simple, a good text editor can really help you while you
 
 ### Text Editors
 #### Atom
-The Atom text editor is a very full featured editor with a huge number of add-ons to make it even more powerful. This is Nik's main editor as is free, cross platform, and has very easy ways to enhance the software through packages. Some of the features that are really nice include SFTP access through a free package, lots of themes, a view for projects in the sidebar, and support for almost any language. However, the editor can be a little heavy and sometime slow in some rare instances.
+The Atom text editor is a very full featured editor with a huge number of add-ons to make it even more powerful. This is Nik's main editor as is free, cross platform, and has very easy ways to enhance the software through packages. Some of the features that are really nice include SFTP access through a free package, lots of themes, a view for projects in the sidebar, and support for almost any language. However, the editor can be a little heavy and sometime slow in some rare instances. Atom can also show you when things are not committed to your git repo.
 
 Cross-platform download: https://atom.io
 
