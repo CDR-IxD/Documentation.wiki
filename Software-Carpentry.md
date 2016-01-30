@@ -25,7 +25,14 @@
 		- [Revolution R](#revolution-r)
 		- [NodeJS](#nodejs)
 		- [Python virtualenv](#python-virtualenv)
-	- [Source code commenting best practices](#source-code-commenting-best-practices)
+	- [Source code style & commenting best practices](#source-code-style-commenting-best-practices)
+		- [Style guides](#style-guides)
+			- [Python Style](#python-style)
+			- [R Style](#r-style)
+			- [Javascript Style](#javascript-style)
+			- [HTML/CSS Style](#htmlcss-style)
+			- [C++/Arduino Style](#carduino-style)
+		- [Commenting your code](#commenting-your-code)
 	- [Unix shell navigation](#unix-shell-navigation)
 	- [Computer Backup](#computer-backup)
 		- [Local backup](#local-backup)
@@ -118,7 +125,31 @@ This tool allows you to see you repo and present the changes you have made.
 ### Python virtualenv
 
 
-## Source code commenting best practices
+## Source code style & commenting best practices
+
+Style and commenting in your code is more important than you would think. When you are writing some code, even a simple analysis script, having good style and comment will allow you to understand your code later and will make your code more readable for others in the group.
+
+### Style guides
+You can find style guides online for different languages. You do not need to hold these a very strict rules, but usign some consistent style will make your code easier to read and easier for others to parse when looking for variables and functions. The google style guides are online and reasonable starters:
+
+#### Python Style
+https://google.github.io/styleguide/pyguide.html
+
+#### R Style
+https://google.github.io/styleguide/Rguide.xml
+
+#### Javascript Style
+https://github.com/airbnb/javascript
+
+#### HTML/CSS Style
+http://google.github.io/styleguide/htmlcssguide.xml
+
+#### C++/Arduino Style
+https://google.github.io/styleguide/cppguide.html
+
+### Commenting your code
+http://improvingsoftware.com/2011/06/27/5-best-practices-for-commenting-your-code/
+
 
 ## Unix shell navigation
 
@@ -139,7 +170,7 @@ Here are options for a few drives:
 
 4TB: http://amzn.com/B00E3RH61W
 
-I use Western Digital and prefer them over Seagate usually.
+I use Western Digital, Lacie, and HGST and prefer them over Seagate usually.
 
 ### Cloud Backup
 
