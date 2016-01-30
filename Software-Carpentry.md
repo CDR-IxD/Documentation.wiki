@@ -20,8 +20,11 @@
 		- [Git](#git)
 			- [GitHub](#github)
 			- [Bitbucket](#bitbucket)
-		- [Git GUI’s - Sourcetree, GitHub Desktop](#git-guis-sourcetree-github-desktop)
+		- [Git GUI’s - Sourcetree](#git-guis-sourcetree)
 	- [Self contained projects in R, NodeJS, Python](#self-contained-projects-in-r-nodejs-python)
+		- [Revolution R](#revolution-r)
+		- [NodeJS](#nodejs)
+		- [Python virtualenv](#python-virtualenv)
 	- [Source code commenting best practices](#source-code-commenting-best-practices)
 	- [Unix shell navigation](#unix-shell-navigation)
 	- [Computer Backup](#computer-backup)
@@ -78,12 +81,42 @@ Cross-platform: https://processing.org/download/
 ### Connecting to the NAS
 
 ## Version Control
+Version control allows you to save snapshots of your code as you work on it. This is great for when you have an idea, make changes and then break everything. You can just revert back to the state when you last had working code. One thing to note, is that you are only as good as your last commit. A good rule is to commit often.
+
+With version control, you save the snapshots on a remote server. This means you can easily share your code, but also that you have a backup off your computer in case anything goes wrong on your local machine.
+
 ### Git
+Within our lab, we have settled on using Git for version control. Although a bit complicated, there are 4 main concepts you need to know:
+
+1. Fetch - Get the status of the remote server, see if you need to update your local copy of the code.
+
+2. Pull - Download the new changes to the code from the remote server.
+
+3. Commit - Save a snapshot of your code locally on your machine.
+
+4. Push - Save a snapshot of all your changes to the code on the remote server.
+
+For remote servers to store and share your code you can use GitHub or Bitbucket. These are online, managed services. They have nice features like issue tracking, wikis (like this one), and code sharing.
+
 #### GitHub
+GitHub is the most popular. Accounts are free and you can get a few private accounts where only you and your collaborators can see your code. This is really good for sharing open source code that anyone online can use. They have really nice features to manage your code and provide and easy online interface.
+
 #### Bitbucket
-### Git GUI’s - Sourcetree, GitHub Desktop
+Similar to Github, but with education accounts you can get more private repos. We use both and might use either for projects.
+
+### Git GUI’s - Sourcetree
+Git can be used using the command line in your terminal, but this can be a pain. Instead, I like to use a graphical interface for Git. Sourcetree is a nice interface from Atlassian [https://www.sourcetreeapp.com]
+
+This tool allows you to see you repo and present the changes you have made.
 
 ## Self contained projects in R, NodeJS, Python
+
+### Revolution R
+
+### NodeJS
+
+### Python virtualenv
+
 
 ## Source code commenting best practices
 
