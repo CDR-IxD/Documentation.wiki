@@ -13,7 +13,7 @@
 [eGolf Video/Audio System](https://github.com/CDR-IxD/Documentation/wiki/eGolf-Video-Audio-Setup)
 
 ### HRI
-
+[Setup Wifi on GoPros](https://github.com/CDR-IxD/Documentation/wiki/Setup-Wifi-on-GoPros)
 
 ### Driving Simulator
 [Network setup](https://github.com/CDR-IxD/Documentation/wiki/SimNetwork)
