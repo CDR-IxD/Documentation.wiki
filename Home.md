@@ -3,7 +3,7 @@
 ## Table of Contents
 
 ### Upcoming Conference Deadlines
-[Conferences]()
+[Conference Deadlines](https://github.com/CDR-IxD/Documentation/wiki/Upcoming-Conference-Deadlines)
 
 ### General Lab Things
 [Printer Setup](https://github.com/CDR-IxD/Documentation/wiki/Printer-Setup)
