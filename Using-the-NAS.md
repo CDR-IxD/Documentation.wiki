@@ -9,7 +9,7 @@ Within the lab, we have a Networked Attached Server (NAS). This allows you to st
         1. SAMBA - windows file sharing - smb://clifnas.stanford.edu
                 This is the preferred way to connect to the NAS. For ClifNAS, it is only accessible inside of CDR. On a Mac, use smb://nascar.stanford.edu or smb://clifnas.stanford.edu. On Windows use \\nascar.stanford.edu or \\clifnas.stanford.edu
 
-	1. WebDAV - https://clifnas.stanford.edu:5006 (note the https)
+	2. WebDAV - https://clifnas.stanford.edu:5006 (note the https)
 		This is the most accessible connection and is available on all connections (Wifi, Ethernet, VPN)
 
 
