@@ -1,20 +1,20 @@
-#Hardware List#
-0 MacMini1 - main computer, coordinates communication between joystick and robot
-0 White Monitor - see inside computer
-0 Mouse - control computer
-0 Keyboard - control computer
-0 ASUS Router - wireless communications
-0 Cat-5 Cable - connects Router to MacMini
-0 Robot (Neato + Raspberry Pi + External Battery) - the star of the show
-0 Robot Charger - star's gotta eat
-0 Playstation Controller - for sending motion commands
-0 USB Cable - connects Controller to MacMini
+##Hardware List##
+1. MacMini1 - main computer, coordinates communication between joystick and robot
+1. White Monitor - see inside computer
+1. Mouse - control computer
+1. Keyboard - control computer
+1. ASUS Router - wireless communications
+1. Cat-5 Cable - connects Router to MacMini
+1. Robot (Neato + Raspberry Pi + External Battery) - the star of the show
+1. Robot Charger - star's gotta eat
+1. Playstation Controller - for sending motion commands
+1. USB Cable - connects Controller to MacMini
 
-#Computer Setup#
+##Computer Setup##
 + Connect items 1-6
 + Turn Computer On
 
-#Robot Setup#
+##Robot Setup##
 + Turn on robot's internal power switch
 + Hold down home button until robot turns on
 + Fiddle with Dust Pan button to avoid beeping
@@ -23,22 +23,22 @@
 + Turn battery on
 + Wait until red and green batteries blinking on Robot Pi and Blue wifi light fluttering
 
-#Connect to Robot Pi#
+##Connect to Robot Pi##
 + Open Terminal on MacMini
 + ssh pi@neato-**02**.local  <-- modify bolded hostname number to match robot you're seeking to connect to
 + pw: raspberry
 
-#Launch Robot Pi Communications#
+##Launch Robot Pi Communications##
 + Go to Robot Pi Terminal
 + cd ~/node-neato/
 + node neato-server.js  <-- to run
 + if successful: robot will display TESTMODE, terminal will print "Neato ready"
 
-#Controller Setup#
+##Controller Setup##
 + connect cable (item 10) between controller and Macmini
 + power controller on
 
-#Launch Controller Communications#
+##Launch Controller Communications##
 + Open new Terminal on MacMini
 + cd ~/GitRepos/node-neato-ps3controller
 + nano neato-ps3controller.js <-- open for editing
@@ -47,12 +47,12 @@
 + if successful: robot will twitch, terminal will print motion commands
 + joystick enabled
 
-#Using Joystick Controller#
+##Using Joystick Controller##
 + Left nub = fwd/back
 + Right nub = rotate
 + Buttons control speed: square = 100%, triangle = 75%, circle = 50%, X = 25%
 
-#Shut Down Procedure#
+##Shut Down Procedure##
 + Ctrl-C in Controller Terminal <-- ends controller communications
 + Unplug controller
 + Ctrl-C in Robot Pi Terminal <-- ends pi communications
@@ -60,7 +60,7 @@
 + wait for Robot Pi lights to stop blinking, blue wifi to turn off
 + when only red light is on (no blinks), unplug cable or power off battery
 
-#Charging Procedure#
+##Charging Procedure##
 + Charge Neato on Neato Charger (item8)
 + Charge External Battery (used with Pi) using mini-USB cable
 
