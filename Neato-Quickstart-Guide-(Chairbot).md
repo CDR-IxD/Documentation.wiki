@@ -25,7 +25,7 @@
 
 ##Connect to Robot Pi##
 + Open Terminal on MacMini
-+ `ssh pi@neato-**02**.local`  <-- modify bolded hostname number to match robot you're seeking to connect to
++ `ssh pi@neato-02.local`  <-- modify number to match robot id
 + pw: `raspberry`
 
 ##Launch Robot Pi Communications##
