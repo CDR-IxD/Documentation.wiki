@@ -5,9 +5,9 @@
 1. Keyboard - typing to computer
 1. ASUS Router - wireless communications
 1. Cat-5 Cable - connects Router to MacMini
-1. Robot (Neato + Raspberry Pi + External Battery) - the star of the show
+1. Robot (Neato + Raspberry Pi + External Battery) - the star
 1. Robot Charger - star's gotta eat
-1. Playstation Controller - for sending motion commands
+1. Playstation Controller - sends motion commands
 1. USB Cable - connects Controller to MacMini
 
 ##Computer Setup##
