@@ -25,13 +25,13 @@
 
 ##Connect to Robot Pi##
 + Open Terminal on MacMini
-+ ssh pi@neato-**02**.local  <-- modify bolded hostname number to match robot you're seeking to connect to
-+ pw: raspberry
++ `ssh pi@neato-**02**.local`  <-- modify bolded hostname number to match robot you're seeking to connect to
++ pw: `raspberry`
 
 ##Launch Robot Pi Communications##
 + Go to Robot Pi Terminal
-+ cd ~/node-neato/
-+ node neato-server.js  <-- to run
++ `cd ~/node-neato/`
++ `node neato-server.js`  <-- to run
 + if successful: robot will display TESTMODE, terminal will print "Neato ready"
 
 ##Controller Setup##
@@ -40,10 +40,10 @@
 
 ##Launch Controller Communications##
 + Open new Terminal on MacMini
-+ cd ~/GitRepos/node-neato-ps3controller
-+ nano neato-ps3controller.js <-- open for editing
++ `cd ~/GitRepos/node-neato-ps3controller`
++ `nano neato-ps3controller.js` <-- open for editing
 + update hostname variable on third line of file to current robot id number, if necessary
-+ node neato-ps3controller.js
++ `node neato-ps3controller.js`
 + if successful: robot will twitch, terminal will print motion commands
 + joystick enabled
 
@@ -53,10 +53,10 @@
 + Buttons control speed: square = 100%, triangle = 75%, circle = 50%, X = 25%
 
 ##Shut Down Procedure##
-+ Ctrl-C in Controller Terminal <-- ends controller communications
++ `Ctrl-C` in Controller Terminal <-- ends controller communications
 + Unplug controller
-+ Ctrl-C in Robot Pi Terminal <-- ends pi communications
-+ sudo halt in Robot Pi Terminal <-- turns off Robot Pi
++ `Ctrl-C` in Robot Pi Terminal <-- ends pi communications
++ `sudo halt` in Robot Pi Terminal <-- turns off Robot Pi
 + wait for Robot Pi lights to stop blinking, blue wifi to turn off
 + when only red light is on (no blinks), unplug cable or power off battery
 
