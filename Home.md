@@ -16,7 +16,8 @@
 [eGolf Video/Audio System](https://github.com/CDR-IxD/Documentation/wiki/eGolf-Video-Audio-Setup)
 
 ### HRI
-[Neato Quickstart Guide (Chairbot)(https://github.com/CDR-IxD/Documentation/wiki/Neato-Quickstart-Guide-(Chairbot))
+[Neato/Chairbot Quickstart Guide](https://github.com/CDR-IxD/Documentation/wiki/Neato-Quickstart-Guide-(Chairbot))
+
 [Setup Wifi on GoPros](https://github.com/CDR-IxD/Documentation/wiki/Setup-Wifi-on-GoPros)
 
 ### Driving Simulator
