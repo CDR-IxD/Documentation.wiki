@@ -1,8 +1,8 @@
 ##Hardware List##
-1. MacMini1 - main computer, coordinates communication between joystick and robot
-1. White Monitor - see inside computer
-1. Mouse - control computer
-1. Keyboard - control computer
+1. MacMini1 - main computer
+1. White Monitor - visualize computer
+1. Mouse - navigate computer
+1. Keyboard - typing to computer
 1. ASUS Router - wireless communications
 1. Cat-5 Cable - connects Router to MacMini
 1. Robot (Neato + Raspberry Pi + External Battery) - the star of the show
