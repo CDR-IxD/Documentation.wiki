@@ -19,8 +19,7 @@
 + Hold down home button until robot turns on
 + Fiddle with Dust Pan button to avoid beeping
 + Confirm Robot's Raspberry Pi ("Robot Pi") is connected to Neato
-+ Connect Robot Pi to either battery power (or MacMini in a pinch)
-+ Turn battery on
++ Connect Robot Pi to battery power (or MacMini in a pinch)
 + Wait until red and green batteries blinking on Robot Pi and Blue wifi light fluttering
 
 ##Connect to Robot Pi##
