@@ -7,7 +7,11 @@ Within the lab, we have a Networked Attached Server (NAS). This allows you to st
 3. You can connect to the NAS using SMB (SAMBA) methods:
 
 SAMBA - windows file sharing for both Mac and Windows
-This is the preferred way to connect to the NAS. For ClifNAS, it is only accessible inside of CDR. On a Mac, use smb://nascar.stanford.edu or smb://clifnas.stanford.edu. On Windows use \\nascar.stanford.edu or \\clifnas.stanford.edu
+This is the preferred way to connect to the NAS. For ClifNAS, it is only accessible inside of CDR. 
+
+On a Mac, sue Finder and go to "Go --> Connect to Server" then use **smb://nascar.stanford.edu** or **smb://clifnas.stanford.edu**. 
+
+On Windows use **\\nascar.stanford.edu** or **\\clifnas.stanford.edu** in the Windows explorer bar.
 
 4. Remember your passwords. The only way to reset passwords is to email me and have me reset it. I am looking into a way to reset your own passwords now, but for the time being, please remember your passwords!
 
