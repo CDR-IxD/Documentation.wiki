@@ -30,6 +30,6 @@
 [Development Station](https://github.com/CDR-IxD/Documentation/wiki/Development-Station)
 
 ### On Road Setup
-[Nissan Leaf Power System[(https://github.com/CDR-IxD/Documentation/wiki/Nissan-Leaf-Power-System)
+[Nissan Leaf Power System](https://github.com/CDR-IxD/Documentation/wiki/Nissan-Leaf-Power-System)
 
 ### Participant Recruitment
