@@ -14,4 +14,4 @@ The setup is as follows:
 This system was tested on the Nissan leaf with a load of 300W and there was no noticeable heating (any elements above 20C) for any of our system components. 
 
 For a quick diagram of the system, please see the image below:
-![Power diagram of the Nissan Leaf Setup](http://imgur.com/AWz3t3B)
+![Power diagram of the Nissan Leaf Setup](http://imgur.com/AWz3t3B.jpg)
